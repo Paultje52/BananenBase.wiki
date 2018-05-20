@@ -1,1 +1,1 @@
-Welkom op de BananenBase wiki!
+Welkom op de BananenBase wiki! Bekijk de pagina's rechts om hulp te krijgen! Kan je het antwoord op je vraag niet vinden? Stuur dan een issue met support als onderwerp!
