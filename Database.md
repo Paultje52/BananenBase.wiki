@@ -42,3 +42,19 @@ Dan krijg je dit: 'value'
 
 ## Delete
 De naam zegt al genoeg. Je kunt ook keys verwijderen. Dit wordt er bijvoorbeeld bij de BananenBot gedaan als je de BananenBot uit je server kickt.
+
+## Hoe kan je het gebruiken in deze base/framework?
+### Bekijken
+Dat is niet zo moeilijk! Als je naar het bestandje 'guildSettings.js' gaat, dan zie je daar dit:
+```js
+exports.run = (config, data, message) => {
+  if (!data.get(`${message.guild.id}.prefix`)) data.set(`${message.guild.id}.prefix`, `!`);
+}
+```
+We gaan ons nu focussen op dit stukje: `if (!data.get(`${message.guild.id}.prefix`)) data.set(`${message.guild.id}.prefix`, `!`)`
+
+Wat er gebeurt is heel simpel: Eerst gaat de bot kijken of die van de guildID de prefix kan krijgen. Als dat niet zo is, dan zet die de prefix. Als dat wel zoe is, dan gaat die gewoon door zonder iets te doen!
+
+Dit is zo geregeld zodat je altijd extra settings kan toevoegen zonder problemen!
+### Toevoegen
+Als je weet hoe het werkt, gaan we nu een key toevoegen, namelijk 'test'! Dan pak je het voorbeeld van prefix, en dan verander je elke 'prefix' die er staat naar 'test'. En de '!' die er staat kan je aanpassen naar welke key jij op 'test' wilt hebben, dus het is eigenlijk niet zo moeilijk!
