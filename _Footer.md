@@ -1,0 +1,1 @@
+**_©BananenBot 2017-2018 - all rights saved_**
