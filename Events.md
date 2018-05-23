@@ -4,7 +4,7 @@ Een event is een gebeurtenis in discord.js! Je hebt verschillende events, zoals 
 ### Hoe moet ik ze in deze base gebruiken?
 Bij deze base heeft elk event een appart mapje! Wij gaan ons tijdens deze tutorial bezig houden met de event 'guildCreate'. Je maakt in het mapje 'events' een bestand aan dat 'guildDelete.js' heet. Dan zet je daarin deze code:
 ```js
-exports.run = (client, data, config, start, ..args, queue) => {
+exports.run = (client, ..args) => {
   //Hier de event code
 }
 exports.config = {
