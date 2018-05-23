@@ -2,6 +2,8 @@
 Je hebt verschillende commands. Die commands kan je allemaal indelen in groepen. Wij gaan nu een 'ping' command maken voor de groep 'main'. Je maakt dus in het mapje 'commands' een mapje aan dat 'main' heet. Daarin maak je een bestandje dat 'ping.js' heet! En dan edit je dat bestandje en zet je er deze tekst in:
 ```js
 exports.run = (client, message, args) => {
+  let data = client.data;
+  let config = client.config;
   //Zet hier neer wat er moet gebeuren als het command wordt uitgevoerd!
 }
 exports.help = {
@@ -25,7 +27,7 @@ exports.help = {
 En dan alleen nog maar het command zelf!
 Hiervoor gebruiken we maar 2 extra regels, namelijk het zetten van een variable en het bericht versturen en bewerken! Dus dit is onze run dan:
 ```js
-exports.run = (client, message, args, data, config, queue) => {
+exports.run = (client, message, args) => {
   let now = Date.now();
   message.channel.send(":ping_pong:...").then(msg => {msg.edit(`:ping_pong: ${Number(Date.now() - now) - Math.floor(client.ping)}ms + DiscordAPI ${Math.floor(client.ping)}`)});
 }
