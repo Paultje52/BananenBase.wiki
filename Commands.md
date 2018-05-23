@@ -1,7 +1,7 @@
 # Commands
 Je hebt verschillende commands. Die commands kan je allemaal indelen in groepen. Wij gaan nu een 'ping' command maken voor de groep 'main'. Je maakt dus in het mapje 'commands' een mapje aan dat 'main' heet. Daarin maak je een bestandje dat 'ping.js' heet! En dan edit je dat bestandje en zet je er deze tekst in:
 ```js
-exports.run = (client, message, args, data, config, queue) => {
+exports.run = (client, message, args) => {
   //Zet hier neer wat er moet gebeuren als het command wordt uitgevoerd!
 }
 exports.help = {
