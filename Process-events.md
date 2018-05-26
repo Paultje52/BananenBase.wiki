@@ -9,7 +9,7 @@ Process events en client events bestanden lijken veel op elkaar. Sterker nog: Ik
 ## Het gebruiken
 Druk [hier](https://nodejs.org/api/process.html#process_process_events) voor alle process events en meer informatie over process! Hier is de standaard code die je moet gebruiken bij process events: 
 ```js
-exports.run = (..args) => {
+exports.run = (...args, client) => {
   //Hier je process event code
 }
 
