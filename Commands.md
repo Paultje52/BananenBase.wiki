@@ -1,16 +1,25 @@
 # Commands
 Je hebt verschillende commands. Die commands kan je allemaal indelen in groepen. Wij gaan nu een 'ping' command maken voor de groep 'main'. Je maakt dus in het mapje 'commands' een mapje aan dat 'main' heet. Daarin maak je een bestandje dat 'ping.js' heet! En dan edit je dat bestandje en zet je er deze tekst in:
 ```js
-exports.run = (client, message, args) => {
+const Discord = require("discord.js");
+exports.run = async (client) => {
   let data = client.data;
   let config = client.config;
+  let message = client.message;
+  let args = client.args;
   //Zet hier neer wat er moet gebeuren als het command wordt uitgevoerd!
 }
 exports.help = {
   name: "NAAM",
   usage: "GEBRUIK",
   description: "BESCHRIJVING",
-  category: "CATEGORIE"
+  category: "MAP"
+}
+exports.config = {
+  enable: true,
+  guildPermission: 0,
+  userPermission: 0,
+  guildOnly: false
 }
 ```
 
@@ -32,4 +41,22 @@ exports.run = (client, message, args) => {
   message.channel.send(":ping_pong:...").then(msg => {msg.edit(`:ping_pong: ${Number(Date.now() - now) - Math.floor(client.ping)}ms + DiscordAPI ${Math.floor(client.ping)}`)});
 }
 ```
-En dan heb je een command! Dit kan je dan doen bij elk command dat je wilt maken!
+
+Er is ook een config, waarbij je een aantal dingen kan confureren! Je kunt het command aan of uit zetten, de gebruiker- en server permission en of de bot ook in servers moet werken! Dat kan je hier selecteren:
+```js
+exports.config = {
+  enable: true,
+  guildPermission: 0,
+  userPermission: 0,
+  guildOnly: false
+}
+```
+Je kunt bij guild- en user permission alleen getallen van 0 (uit) tot 5 invullen!
+
+Voor de server permission kan je kijken in `bot.js`, onder `client.guildPermission`!
+
+Voor user permission moeten de users een rol hebben. Daarvoor moet je kijken in `guildSettings.js`, en daar zie je dan van regel 7 tot 11 de rollen staan!
+
+ 
+
+**En dan heb je een command! Dit kan je dan doen bij elk command dat je wilt maken!**
