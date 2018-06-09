@@ -1,11 +1,9 @@
-### BananenBase
-[Home](https://github.com/Paul52Games/BananenBase/wiki)\n
+# BananenBase
+[Home](https://github.com/Paul52Games/BananenBase/wiki)
+
 [Informatie](https://github.com/Paul52Games/BananenBase)
 
-
-
-
-### Uitleg
+# Uitleg
 [Commands](https://github.com/Paul52Games/BananenBase/wiki/Commands)
 
 [Database](https://github.com/Paul52Games/BananenBase/wiki/Database)
