@@ -4,6 +4,8 @@
 [Informatie](https://github.com/Paul52Games/BananenBase)
 
 
+
+
 ### Uitleg
 [Commands](https://github.com/Paul52Games/BananenBase/wiki/Commands)
 
