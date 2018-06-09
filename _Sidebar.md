@@ -1,6 +1,5 @@
 ### BananenBase
-[Home](https://github.com/Paul52Games/BananenBase/wiki)
-
+[Home](https://github.com/Paul52Games/BananenBase/wiki)\n
 [Informatie](https://github.com/Paul52Games/BananenBase)
 
 
