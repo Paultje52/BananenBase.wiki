@@ -1,9 +1,11 @@
 # BananenBase
 [Home](https://github.com/Paul52Games/BananenBase/wiki)
 
-[Informatie](https://github.com/Paul52Games/BananenBase)
+[LEES DIT](https://github.com/Paul52Games/BananenBase/blob/master/README.md)
 
 # Uitleg
+[Alle voorbeelden]
+
 [Commands](https://github.com/Paul52Games/BananenBase/wiki/Commands)
 
 [Database](https://github.com/Paul52Games/BananenBase/wiki/Database)
