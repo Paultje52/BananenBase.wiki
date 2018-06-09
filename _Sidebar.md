@@ -3,6 +3,9 @@
 
 [LEES DIT](https://github.com/Paul52Games/BananenBase/blob/master/README.md)
 
+# Setup
+BINNENKORT!
+
 # Uitleg
 [Alle voorbeelden](https://github.com/Paul52Games/BananenBase/wiki/Alle-Voorbeelden)
 
