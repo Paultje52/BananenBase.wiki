@@ -13,17 +13,17 @@ Nadat je FileZilla hebt geïnstalleerd, open je het en je bent klaar!
 
 ## Hulp
 ### Verbinden met een server
-PLAATJE.
+![](http://paul52games.eu5.org/tutorials/fillezilla/verbinden.png)
 De host is waar je het IP van de webserver moet invullen.
 De gebruikersnaam is de gebruikersnaam van het FTP account waarmee je met de server kan verbinden!
 Het wachtwoord is het wachtwoord van het FTP account!
 Poort. De poort is een soort code die dingen vertelt aan filezilla. Bij de meeste host adressen zie je op het einde :2 CIJFERS. Dan hoef je dus niets in te vullen. Voor meer informatie: Neem contact op met de systeem beheer van de hosting
 
 ### Layout
-PLAATJE
+![](http://paul52games.eu5.org/tutorials/fillezilla/layout.png)
 
 ### Wachtrij
-PLAATJE
+![](http://paul52games.eu5.org/tutorials/fillezilla/wachtrij.png)
 In de wachtrij staan alle bestanden die je wilt uploaden. door een bestand te selecteren en dan op delete (toetsenbord) te drukken wordt het uploade van het bestand geanuleerd!
 
 ### Iets lukt niet
