@@ -4,7 +4,7 @@
 [LEES DIT](https://github.com/Paul52Games/BananenBase/blob/master/README.md)
 
 # Uitleg
-[Alle voorbeelden]
+[Alle voorbeelden](https://github.com/Paul52Games/BananenBase/wiki/Voorbeelden)
 
 [Commands](https://github.com/Paul52Games/BananenBase/wiki/Commands)
 
