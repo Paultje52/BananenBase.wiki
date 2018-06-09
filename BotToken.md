@@ -13,7 +13,7 @@ aanpassen) en misschien een description. De description zie alleen jij, dus daar
 Ga naar onder naar 'Bot user'. Daar zie je dan een knop 'create bot user'. Druk daar op en druk daarna op 'yes, do it!'. Dan is je bot aangemaakt. Druk dan op 'reveal' achter 'token:'. Alle tekens die jij daar ziet is je bot token! Copy die, zet die in het bestandje van de config bij token, herlaat de pagina waar de token op staat en kopieëer iets anders als je token. ZO kan je token nooit worden geleakt!
 
 ### Stap 4
-Nu alleen nog maar een invite link van je bot maken! Scrol naar boven naar clientID: Copieër vervolgens die nummers en vul die hier in op de plek waar nu '<BOT CLIENT ID>' staat: `https://discordapp.com/oauth2/authorize?client_id=<BOT CLIENT ID>&scope=bot&permissions=-1`. Vervolgens ga je naar die site, selecteer je een server en kan je je bot gaan [runnen](https://github.com/Paul52Games/BananenBase/wiki/Runnen)!
+Nu alleen nog maar een invite link van je bot maken! Scrol naar boven naar clientID: Copieër vervolgens die nummers en vul die hier in op de plek waar nu `<BOT CLIENT ID>` staat: `https://discordapp.com/oauth2/authorize?client_id=<BOT CLIENT ID>&scope=bot&permissions=-1`. Vervolgens ga je naar die site, selecteer je een server en kan je je bot gaan [runnen](https://github.com/Paul52Games/BananenBase/wiki/Runnen)!
 
 ## Help
 ### Mijn bot token is geleakt!?
