@@ -13,3 +13,5 @@
 [Functions](https://github.com/Paul52Games/BananenBase/wiki/Functions)
 
 [Process Events](https://github.com/Paul52Games/BananenBase/wiki/Process-events)
+
+[Configs](https://github.com/Paul52Games/BananenBase/wiki/Config)
