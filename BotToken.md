@@ -14,3 +14,10 @@ Ga naar onder naar 'Bot user'. Daar zie je dan een knop 'create bot user'. Druk 
 
 ### Stap 4
 Nu alleen nog maar een invite link van je bot maken! Scrol naar boven naar clientID: Copieër vervolgens die nummers en vul die hier in op de plek waar nu '<BOT CLIENT ID>' staat: `https://discordapp.com/oauth2/authorize?client_id=<BOT CLIENT ID>&scope=bot&permissions=-1`. Vervolgens ga je naar die site, selecteer je een server en kan je je bot gaan [runnen](https://github.com/Paul52Games/BananenBase/wiki/Runnen)!
+
+## Help
+### Mijn bot token is geleakt!?
+Ga snel naar je bot op [DiscordApp Developer applications](https://discordapp.com/developers/applications/me) en scrol naar onder naar bot user. Druk op reveal token en dan op 'generate new'. Nu heb je een nieuwe token!
+
+### Het lukt niet
+Lees het opnieuw. Lukt het na 3x proberen nog niet? Maak dan een [Issue](https://github.com/Paul52Games/BananenBase/issues) aan en zet als titel 'support - bot token'!
