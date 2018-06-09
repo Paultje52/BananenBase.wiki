@@ -1,4 +1,4 @@
-# Voorbeelden
+# Alle Voorbeelden
 ### Commands
 ```js
 exports.run = async (client, message, args) => {
