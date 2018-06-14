@@ -11,4 +11,4 @@ Daarna moet je de laatste release pakken van de BananenBase! Druk [hier](https:/
 Als je de bot hebt gedownload, moet je hem ook nog [runnen](https://github.com/Paul52Games/BananenBase/wiki/Runnen)! 
 
 #  
-En je bent klaar! vergeet niet om een Star te geven en onze (support server)[https://discord.gg/BsPcC99] te joinen!
+En je bent klaar! vergeet niet om een Star te geven en onze [support server](https://discord.gg/BsPcC99) te joinen!
