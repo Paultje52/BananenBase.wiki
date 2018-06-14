@@ -4,7 +4,9 @@
 [LEES DIT](https://github.com/Paul52Games/BananenBase/blob/master/README.md)
 
 # Setup
-BINNENKORT!
+[Runnen](https://github.com/Paul52Games/BananenBase/wiki/Runnen)
+
+[Bot aanmaken](https://github.com/Paul52Games/BananenBase/wiki/BotToken)
 
 # Uitleg
 [Alle voorbeelden](https://github.com/Paul52Games/BananenBase/wiki/Alle-Voorbeelden)
