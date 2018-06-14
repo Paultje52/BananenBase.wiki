@@ -4,7 +4,7 @@
 [LEES DIT](https://github.com/Paul52Games/BananenBase/blob/master/README.md)
 
 # [Setup](https://github.com/Paul52Games/BananenBase/wiki/Setting-up)
-Sub tutorials voor setup: [Runnen](https://github.com/Paul52Games/BananenBase/wiki/Runnen), [FileZilla](https://github.com/Paul52Games/BananenBase/wiki/FileZilla), [bot maken](https://github.com/Paul52Games/BananenBase/wiki/BotToken) en [release](https://github.com/Paul52Games/BananenBase/wiki/Release)
+Sub tutorials voor setup: [Runnen](https://github.com/Paul52Games/BananenBase/wiki/Runnen), [FileZilla](https://github.com/Paul52Games/BananenBase/wiki/FileZilla), [bot maken](https://github.com/Paul52Games/BananenBase/wiki/BotToken) en [release](https://github.com/Paul52Games/BananenBase/wiki/Releases)
 
 # Uitleg
 [Alle voorbeelden](https://github.com/Paul52Games/BananenBase/wiki/Alle-Voorbeelden)
