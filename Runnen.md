@@ -10,6 +10,7 @@ npm i -s readline
 npm i -s fs
 npm i -s self-reload-json
 npm i -s chalk
+npm i -s moment
 ```
 Als je dat gedaan hebt, sluit je de console of run je het command `exit` in de console.
 
@@ -28,6 +29,7 @@ npm i -s readline
 npm i -s fs
 npm i -s self-reload-json
 npm i -s chalk
+npm i -s moment
 exit
 ```
 Daarna druk je 1x op enter en je moet wachten. Als de cmd dan weg gaat, dan ben je al een stuk verder!
