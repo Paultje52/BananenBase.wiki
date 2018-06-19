@@ -13,7 +13,8 @@ exports.help = {
   name: "NAAM",
   usage: "GEBRUIK",
   description: "BESCHRIJVING",
-  category: "MAP"
+  category: "MAP",
+  extraCommands: ["EXTRA", "COMMANDS"]
 }
 exports.config = {
   enable: true,
@@ -23,13 +24,14 @@ exports.config = {
 }
 ```
 
-Als eerst gaan we kijken naar de help. Je moet de naam, gebruik, beschrijving en categorie invullen. Bij het command dat wij aan het maken zijn, is dat dit:
+Als eerst gaan we kijken naar de help. Je moet de naam, gebruik, beschrijving, extra commands en categorie invullen. Bij het command dat wij aan het maken zijn, is dat dit:
 ```js
 exports.help = {
   name: "ping",
   usage: "ping",
   description: "Bekijk de reactie snelheid van de bot!",
-  category: "Main"
+  category: "Main",
+  extraCommands: ["p"]
 }
 ```
 
@@ -59,4 +61,4 @@ Voor user permission moeten de users een rol hebben. Daarvoor moet je kijken in 
 
  
 
-**En dan heb je een command! Dit kan je dan doen bij elk command dat je wilt maken!**
+**En dan heb je een command! Dit command werkt als je `!ping` en `!p` doet (die `!p` staat bij extra commands, daar kan je er nog meer bij toevoegen)! Dit kan je dan doen bij elk command dat je wilt maken!**
