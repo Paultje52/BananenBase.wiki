@@ -1,4 +1,3 @@
-# Setup
 Natuurlijk moet je de BananenBase goed configureren voordat je hem kunt gebruiken. Je hebt verschillende stappen die je moet ondernemen voordat je kan beginnen.
 
 
