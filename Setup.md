@@ -28,4 +28,34 @@ Eerst moet je de base downloaden. Het is aangeraden om [git](https://git-scm.com
 5. Wacht en ga dan door naar het kopje **configuratie**!
 
 ## Configuratie
-Dit komt binnenkort!
+### config.js
+We beginnen met de config. Zoals je waarschijnlijk hebt gezien, is er geen config in de base, en als je de base probeert te runnen, krijg je de error dat er geen config is. De config staat niet bij de code ivm veiligheidredenen.
+Maak een bestandje in de home dir (waar ook de file `bot.js` staat) genaamd `config.js`. Zet dit vervolgens in die file: 
+```js
+module.exports = {
+   commandConfig: { // De commandconfiguratie
+     basicPermissions: { // De basic permissies die de bot of de user moet hebben voor een command.
+       me: ["READ_MESSAGES", "SEND_MESSAGES", "EMBED_LINKS", "ATTACH_FILES", "EXTERNAL_EMOJIS"],
+       user: ["READ_MESSAGES", "SEND_MESSAGES"]
+     },
+     levels: { // De levels van een command
+       server: [ // De server levels
+         {level: ["425643727953068042", "352777899738267649"]},
+         {level: ["425643727953068042"]}
+       ],
+       user: [ // De userlevels
+         "dj",
+         "moderator",
+         "admin"
+       ]
+     }
+   },
+   prefix: "PREFIX", // De prefix
+   token: "TOKEN", // De token van de bot
+   botOwner: ["JE DISCORD ID"], // De botowner
+   igrone: { // Wat moet er worden genegeerd?
+     pm: true,
+     bot: true
+   }
+}
+```
