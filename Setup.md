@@ -59,3 +59,6 @@ module.exports = {
    }
 }
 ```
+We beginnen bovenaan en we gaan naar onder.
+#### commandConfig
+##### hi
