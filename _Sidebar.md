@@ -1,7 +1,6 @@
 #### BananenBase
 
 [Home](https://github.com/Paul52Games/BananenBase/wiki)
-
 [De BananenBase configureren](https://github.com/Paul52Games/BananenBase/wiki/Setup)
 
 
