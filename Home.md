@@ -1,1 +1,3 @@
-Welkom op de BananenBase wiki! Deze wiki wordt NIET gebruikt. Binnenkort komt er een duidelijke documentatie.
+Welcome to the BananenBase wiki!
+
+The wiki is currently being created, and is not yet complete.
