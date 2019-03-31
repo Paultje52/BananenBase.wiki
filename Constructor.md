@@ -13,7 +13,7 @@ Next you need to construct Banana Base.
 const BananenBase = require ("bananabase");
 
 // Constructing the base
-new BananenBase ({
+new BananenBase({
   // Data
 }); 
 ```
@@ -21,4 +21,4 @@ new BananenBase ({
 
 # Options
 ## Token
-The token is required. This is the password for your discord bot. Press [here] (token) for more information.
+The token is required. This is the password for your discord bot. Press [here](token) for more information.
