@@ -1,1 +1,1 @@
-**_©BananenBot 2017-2019 - all rights saved_**
+**_©BananenBot 2017-2020 - all rights saved_**
