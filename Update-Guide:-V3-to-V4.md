@@ -9,13 +9,13 @@ V3 is still supported for security updates and bug fixes, but it won’t get new
     - [Starting](#starting)<br>
     - [Loading](#loading-commands-and-events)<br>
     - [Databases](#databases)
-- [Modules](#modules-1)
-- [Commands](#commands)<br>
+- [**Modules**](#modules-1)
+- [**Commands**](#commands)<br>
   - [Command options for modules](#client-options-for-modules)<br>
   - [Help options](#help-options)<br>
   - [Client to BananenBase](#command-options-for-modules)<br>
   - [Ready](#ready)
-- [Events](#events)
+- [**Events**](#events)
 
 # Main class
 > Also, take a look at the [Main Constructor Page](../Main-constructor)
