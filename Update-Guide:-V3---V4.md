@@ -2,8 +2,24 @@ This is the update guild to update your code if you want to go to BananenBase V4
 
 V3 is still supported for security updates and bug fixes, but it won’t get new features. V4 is a compleat rewrite with many new and improved features, including a better documentation!
 
+# Content
+- [**Main class**](#main-class)<br>
+  - [Constructor](#constructor)<br>
+  - [Modules](#modules)<br>
+    - [Starting](#starting)<br>
+    - [Loading](#loading-commands-and-events)<br>
+    - [Databases](#databases)
+- [Modules](#modules-1)
+- [Commands](#commands)<br>
+  - [Command options for modules](#client-options-for-modules)<br>
+  - [Help options](#help-options)<br>
+  - [Client to BananenBase](#command-options-for-modules)<br>
+  - [Ready](#ready)
+- [Events](#events)
+
 # Main class
 > Also, take a look at the [Main Constructor Page](../Main-constructor)
+
 We made a module system, in stead of just throwing everything in one big piece of code. This gives users the ability to only load the modules that they need, and even make custom modules to fit there needs.
 
 ## Constructor
@@ -98,7 +114,7 @@ super(BananenBase, {
 });
 ```
 
-## BananenBase in stead of client
+## BananenBase instead of client
 When you’re command is constructed, you get the whole BananenBase object. The parent class will set the Discord.js client on `this.client` and the BananenBase on `this._BananenBase`.
 
 This isn’t a big change, and you can just keep the name the same.
