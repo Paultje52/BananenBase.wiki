@@ -27,7 +27,7 @@ Take a look at the documentation of the modules to see what each module does and
 
 **Warning:** You can also enable modules made by other users. Those modules can be harmful. Only load modules from third-parties if you’re sure what you're doing!!!
 
-You can also add an array of multiple modules. A module has to be a class or string you can load multiple modules at once in an array.
+A module has to be a class or string you can load multiple modules at once in an array.
 
 **Full function:** `myBot.addModule("MODULE", {module: "options"})`
 
