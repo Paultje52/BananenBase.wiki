@@ -80,7 +80,7 @@ myBot.addModule(["loader"]);
 ## Ready()
 When you added all your modules, you have to wait until the bot is ready. This can be with `await` or a callback.
 
-When the BananenBase is ready, your bot isn't online yet! Use the [Start Module](Module:-Start) to start your bot!
+When the BananenBase is ready, your bot isn't online yet! Use the [Start Module](../Module:-Start) to start your bot!
 
 ### Example
 ```js
