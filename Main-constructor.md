@@ -23,11 +23,11 @@ The BananenBase changes the `console.warn` function. It adds a yellow prefix (`[
 After you created your bot, you can add modules. By default, only the [start](/modules/start) module is loaded. Use the `.addModule` function to add a module.<br>
 You can click [here](/modules) to see a list of all the modules!
 
-Look at the documentation of the modules to see what each module does and how you can use it.
+Take a look at the documentation of the modules to see what each module does and how you can use it.
 
-**Warning:** You can also enable modules from other users. Those modules can be harmful. Only load modules from third-party’s if you’re sure what your doing!!!
+**Warning:** You can also enable modules made by other users. Those modules can be harmful. Only load modules from third-parties if you’re sure what you're doing!!!
 
-You can also add an array of multiple modules. A module can be an object or a string for a module in the BananenBase. 
+You can also add an array of multiple modules. A module has to be a class or string you can load multiple modules at once in an array.
 
 **Full function:** `myBot.addModule("MODULE", {module: "options"})`
 
@@ -50,11 +50,11 @@ myBot.addModule("loader", {
 ## setConfig()
 You can also set a config for your bot.
 
-The BananenBase uses one option: `prefix`. This needs to be a string. It's the prefix of all your commands. 
+The BananenBase uses one option: `prefix`. This needs to be a string. It's the prefix used for all your commands. 
 
-You can add an object, named `modules` for module configuration. In this object, make objects, with the name of your module. Within this object, set your options.
+You can add an object, named `modules` for module configuration. In this object, make objects with the name of your module. Within this object you can set your options.
 
-The function wants a config object. You can make the object in the same file, or you can load the config with NodeJS's `require`.
+The setConfig() function wants an object. You can make the object in the same file, or you can load the config from an external JSON file with NodeJS's `require("filename")`.
 
 ### Example
 This example has `!!!` as prefix, and for the `loader` module the `command` in the config.
@@ -78,9 +78,9 @@ myBot.addModule(["loader"]);
 ```
 
 ## Ready()
-When you added all your modules, you have to wait until the bot is ready. This can be with `await` or a callback.
+When you've added all your modules, you have to wait untill the bot is ready. This can be with an `await` keywoard (keep in mind your function needs to be async to use await!) or a callback.
 
-When the BananenBase is ready, your bot isn't online yet! Use the [Start Module](../Module:-Start) to start your bot!
+When the BananenBase is ready, your bot won't be online yet! Use the [Start Module](../Module:-Start) to start your bot!
 
 ### Example
 ```js
@@ -102,19 +102,19 @@ myBot.ready(() => {
 
 .set(KEY, Value) > _Sets a key to a value, same as BananenBase.<KEY> = <VALUE>_
 
-.addModule(Module||Array, options: {}) > _Addes one or multiple modules. A module can be a string or a class. Also gives options for that module._
+.addModule(Module||Array, options: {}) > _Adds one or multiple modules. A module can be a string or a class. Also gives options for that module._
 
-.setConfig(config: {}) > _Addes the config to the BananenBase_
+.setConfig(config: {}) > _Adds the config to BananenBase_
 
-.ready(callback) > _Do something when the BananenBase is ready_
+.ready(callback) > _Do something when BananenBase is ready_
 
 ### Variables
 
-token > _You're bot's token_
+token > _Your bot's token_
 
-loading > _If the BananenBase is loading something, boolean_
+loading > _If the BananenBase is loading something, this is a boolean_
 
-toConfigure > _An object with the module names that the BananenBase is configuring_
+toConfigure > _An object with the module names that BananenBase is configuring_
 
 commandChecks > _An array with functions that will be executed when a command is runned_
 
