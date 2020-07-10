@@ -30,6 +30,7 @@ Take a look at the documentation of the modules to see what each module does and
 A module has to be a class or string you can load multiple modules at once in an array.
 
 **Full function:** `myBot.addModule("MODULE", {module: "options"})`
+However we recommend to use the config.
 
 The option parameter needs to be an object. You can also use your config, take a look at the [setConfig](#setconfig) function.
 
