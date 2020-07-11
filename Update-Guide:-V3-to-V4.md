@@ -83,7 +83,7 @@ myBot.addModule(“loader”, {
 Databases aren’t added yet. Please come back later!
 
 # Modules
-Like I sad earlier, we now have a module—bases system. There are pre-made modules (Found on the [Modules Page](../modules)), but you can also make your own modules! For more information, take a look at by clicking [here]().
+Like I sad earlier, we now have a module—bases system. There are pre-made modules (Found on the [Modules Page](../modules)), but you can also make your own modules! For more information, take a look at by clicking [here](../Making-your-own-module).
 
 # Commands
 We didn’t change much to the commands. You still need a class for each command, and the parent class is still `BananenBase.command`. We changed some small things to support modules.
