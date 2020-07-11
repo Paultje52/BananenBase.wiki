@@ -8,4 +8,4 @@ This module loads your commands and events
 - [Alias](./Module:-Alias)<br>
 This modules adds aliases support for commands
 
-Want to make your own module? Read the tutorial [here](../Making-your-own-module).
+Want to make your own module? Read the tutorial [here](./Making-your-own-module).
