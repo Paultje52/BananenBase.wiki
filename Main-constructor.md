@@ -21,7 +21,7 @@ The BananenBase changes the `console.warn` function. It adds a yellow prefix (`[
 
 ## addModule()
 After you created your bot, you can add modules. By default, only the [start](/modules/start) module is loaded. Use the `.addModule` function to add a module.<br>
-You can click [here](/modules) to see a list of all the modules!
+You can click [here](/modules) to see a list of all the modules! Want to make your own module? Take a look at [this](../Making-your-own-module)!
 
 Take a look at the documentation of the modules to see what each module does and how you can use it.
 
