@@ -1,4 +1,3 @@
-# Modules
 Here is a list of all the modules in the BananenBase. Click on one to see the documentation of it!
 
 - [Start](./Module:-Start)<br>
