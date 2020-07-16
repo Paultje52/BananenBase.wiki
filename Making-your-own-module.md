@@ -23,6 +23,8 @@ module.exports = MyModule;
 ### Name
 This is the name of your module. An instance of your class will be on `BananenBase.modules.<NAME>`. This is the only required field and it's a string.
 
+> You're name can't contain any uppercase letters!
+
 ### ToConfigure
 The next option is `toConfigure`. Users can add configuration options to your module.<br>
 For each key that you want to configure, add a new key in the `toConfigure` object. The value is a string with requirements for that key. Firstly, set if the key is `required` or `optional`. Then set a point (`.`). After that, set the type it needs to be. The BananenBase will check with Node's `typeof` function.<br>
