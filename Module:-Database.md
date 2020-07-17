@@ -26,5 +26,5 @@ myBot.addModule("database", {
     balance: 100
   },
   inMemory: true // Makes it faster for small bots
-})
+});
 ```
