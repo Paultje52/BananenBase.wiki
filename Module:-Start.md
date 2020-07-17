@@ -1,4 +1,3 @@
-# Start Module
 The start module is the **only** module that get's loaded automatically in BananenBase
 It adds a function: `BananenBaseClass.start()`. When this function is called, and BananenBase is ready, the start module starts the Discord Bot with the token you provided in the BananenBase constructor. 
 
