@@ -158,6 +158,3 @@ class Command extends BananenBase.command {
 
 # Events
 Events haven’t changed at all, except for the BananenBase object instead of the client object, like it is explained [here](#bananenbase-in-stead-of-client).
-
-# Warning
-BananenBase v4 is still in development and things are subject to change! This page isn’t compleat yet!
